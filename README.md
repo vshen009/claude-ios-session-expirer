@@ -1,5 +1,7 @@
 ﻿# Claude iOS Session Expirer
 
+[中文说明](README.zh-CN.md)
+
 A minimal mitmproxy helper for fixing the Claude iOS/iPadOS app when it is stuck in the stale-login loop:
 
 ```text
@@ -191,3 +193,4 @@ This project does not collect, upload, or persist cookies. It only prints reques
 ## Disclaimer
 
 Use at your own risk. This is only for clearing stale local login state on your own Claude iOS/iPadOS app. It cannot unban accounts, bypass restrictions, or guarantee recovery.
+
